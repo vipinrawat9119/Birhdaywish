@@ -1,0 +1,248 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Pacifico&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: 'DM Sans', sans-serif;
+    background: linear-gradient(135deg, #ffe4ed, #f3e5ff, #fff1e6);
+    color: #70465c;
+    overflow-x: hidden;
+}
+
+.screen {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+    position: relative;
+    z-index: 1;
+}
+
+.hidden {
+    display: none !important;
+}
+
+.welcome-card,
+.birthday-card,
+.letter-card {
+    width: 100%;
+    max-width: 520px;
+    background: rgba(255, 255, 255, 0.83);
+    border: 2px solid white;
+    border-radius: 28px;
+    padding: 45px 30px;
+    text-align: center;
+    box-shadow: 0 15px 45px rgba(190, 110, 150, 0.15);
+    animation: appear 0.9s ease;
+}
+
+.top-decoration,
+.letter-decoration {
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+.small-text {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    color: #c27c9e;
+    margin-bottom: 18px;
+}
+
+h1 {
+    font-family: 'Pacifico', cursive;
+    color: #db75a1;
+    font-size: clamp(32px, 8vw, 48px);
+    font-weight: 400;
+    margin-bottom: 12px;
+}
+
+h2 {
+    color: #a56c96;
+    font-size: 23px;
+    margin-bottom: 20px;
+}
+
+.welcome-message,
+.message {
+    font-size: 15px;
+    line-height: 1.9;
+    margin: 20px 0 25px;
+}
+
+button {
+    border: none;
+    padding: 15px 27px;
+    border-radius: 30px;
+    background: linear-gradient(135deg, #ee91b6, #bc91d9);
+    color: white;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: 0 7px 18px rgba(190, 110, 160, 0.2);
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 22px rgba(190, 110, 160, 0.3);
+}
+
+.bottom-text,
+.hint {
+    font-size: 12px;
+    color: #b68aa5;
+    margin-top: 25px;
+}
+
+.cake-container {
+    margin: 30px 0;
+}
+
+.cake {
+    font-size: 100px;
+    animation: bounce 2s infinite;
+}
+
+.candles {
+    font-size: 28px;
+    margin-top: -15px;
+    transition: 0.5s;
+}
+
+.gift-section {
+    margin-top: 40px;
+    animation: appear 0.8s ease;
+}
+
+.gift-section h2 {
+    font-size: 19px;
+}
+
+.gift {
+    background: #fff0f5;
+    font-size: 75px;
+    padding: 10px;
+    box-shadow: none;
+    animation: bounce 1.5s infinite;
+}
+
+.gift:hover {
+    background: #ffe2ed;
+}
+
+.letter-card {
+    text-align: left;
+    padding: 40px;
+}
+
+.letter-decoration {
+    text-align: center;
+}
+
+.letter-card h1 {
+    font-size: 36px;
+}
+
+.letter-message {
+    line-height: 1.9;
+    font-size: 15px;
+    margin-top: 20px;
+}
+
+.signature {
+    margin-top: 30px;
+    text-align: right;
+    color: #c27c9e;
+    line-height: 1.8;
+    font-family: 'Pacifico', cursive;
+    font-size: 18px;
+}
+
+.footer {
+    text-align: center;
+    margin-top: 30px;
+    font-size: 12px;
+    color: #b68aa5;
+}
+
+/* Floating hearts */
+
+.background-hearts {
+    position: fixed;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+    z-index: 0;
+}
+
+.heart {
+    position: absolute;
+    bottom: -30px;
+    animation: floatUp linear forwards;
+    opacity: 0.6;
+}
+
+@keyframes floatUp {
+    to {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+@keyframes bounce {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Confetti */
+
+.confetti {
+    position: fixed;
+    top: -15px;
+    z-index: 10;
+    pointer-events: none;
+    animation: fall 3s linear forwards;
+}
+
+@keyframes fall {
+    to {
+        transform: translateY(110vh) rotate(720deg);
+        opacity: 0;
+    }
+}
+
+@media (max-width: 480px) {
+    .welcome-card,
+    .birthday-card,
+    .letter-card {
+        padding: 35px 22px;
+    }
+
+    .letter-message {
+        font-size: 14px;
+    }
+}
