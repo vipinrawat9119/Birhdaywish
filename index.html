@@ -1,0 +1,115 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Little Surprise for Ankita 🎀</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="background-hearts" id="hearts"></div>
+
+    <!-- Welcome Screen -->
+    <section class="screen" id="welcome">
+        <div class="welcome-card">
+            <div class="top-decoration">🌷 ✨ 🌷</div>
+            <p class="small-text">A LITTLE SOMETHING FOR YOU</p>
+            <h1>Hey, Ankita! 💗</h1>
+            <p class="welcome-message">
+                Someone has prepared a little surprise for you.
+                Are you ready to open it?
+            </p>
+            <button onclick="startSurprise()">Open Your Surprise 🎁</button>
+            <p class="bottom-text">Made with a little love and lots of smiles ♡</p>
+        </div>
+    </section>
+
+    <!-- Birthday Screen -->
+    <section class="screen hidden" id="birthday">
+        <div class="birthday-card">
+
+            <p class="small-text">TODAY IS ALL ABOUT YOU</p>
+            <h1>Happy Birthday!</h1>
+            <h2>Ankita Kumari 💕</h2>
+
+            <div class="cake-container">
+                <div class="cake">🎂</div>
+                <div class="candles" id="candles">🕯️ 🕯️ 🕯️</div>
+            </div>
+
+            <p class="message">
+                May your day be filled with happiness,
+                laughter and beautiful memories.
+            </p>
+
+            <button id="candleBtn" onclick="blowCandles()">
+                Blow the Candles 🕯️
+            </button>
+
+            <p class="hint" id="candleHint">
+                Make a wish before blowing them out! ✨
+            </p>
+
+            <div class="gift-section hidden" id="giftSection">
+                <h2>Your little gift is waiting! 🎀</h2>
+                <button class="gift" onclick="openGift()">
+                    🎁
+                </button>
+                <p>Tap the gift to open it!</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Final Letter -->
+    <section class="screen hidden" id="letter">
+        <div class="letter-card">
+            <div class="letter-decoration">💌 🌸 💌</div>
+
+            <p class="small-text">A LITTLE BIRTHDAY NOTE</p>
+            <h1>Dear Ankita,</h1>
+
+            <p class="letter-message">
+                Happy Birthday, Ankita Kumari! ❤️
+
+                <br><br>
+
+                I hope this new chapter of your life brings
+                you endless happiness, success and countless
+                reasons to smile.
+
+                <br><br>
+
+                Keep being the wonderful person you are.
+                Never stop smiling, dreaming and enjoying
+                all the little moments of life.
+
+                <br><br>
+
+                May all your dreams come true, and may
+                life surprise you with beautiful things.
+
+                <br><br>
+
+                Thank you for being such a lovely friend.
+                Have the most amazing birthday! 🥳
+
+                <br><br>
+
+                <strong>Stay happy, stay blessed! 💗</strong>
+            </p>
+
+            <div class="signature">
+                With best wishes,<br>
+                Your Friend ♡
+            </div>
+
+            <div class="footer">Made especially for you ✨</div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
